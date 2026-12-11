@@ -1,0 +1,8 @@
+{
+  "name": "FocusFlow",
+  "description": "A modern student productivity web application for daily task management, study planning, Pomodoro focus sessions, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
